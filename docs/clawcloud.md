@@ -1,13 +1,15 @@
-# 爪云 (Claw Cloud) 部署 SSH 服务
+# 爪云 (Claw Cloud) 部署 SSH 服务（已停服存档）
 
-> Claw Cloud Run 是一款简洁高效的无服务器部署平台，支持一键部署 Docker 容器。
+> ⚠️ **已停服**：Claw Cloud Run 于 2026-04-23 发布公告，并于 **2026-05-11 停止服务**；原域名 `console.run.claw.cloud`、`docs.run.claw.cloud`、`registry.clawcloud.io` 均已无法解析。以下内容仅作历史存档，请勿再按本文部署；可改用 README 中列出的 Zeabur、Railway、Fly.io 或 Cloudflare。
+>
+> 原文：Claw Cloud Run 是一款简洁高效的无服务器部署平台，支持一键部署 Docker 容器。
 
 ## 平台信息
 
 | 项目 | 说明 |
 |------|------|
-| 官网 | https://console.run.claw.cloud |
-| 文档 | https://docs.run.claw.cloud |
+| 官网 | 已停服（原 console.run.claw.cloud） |
+| 文档 | 已停服（原 docs.run.claw.cloud） |
 | 镜像 | `ghcr.io/vevc/ubuntu:25.7.14` |
 | 端口 | 22 |
 | 难度 | ⭐ 简单 |
@@ -21,7 +23,7 @@
 
 ### 1. 注册账号
 
-访问 [Claw Cloud 控制台](https://console.run.claw.cloud)，使用 GitHub 账号登录。
+原控制台（console.run.claw.cloud）已无法访问，本步骤不再适用。
 
 > 💡 建议使用注册满 180 天的 GitHub 账号，可获得每月 $5 免费额度
 
